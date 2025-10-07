@@ -1,0 +1,101 @@
+/* simple friendly styling */
+body {
+  margin: 0;
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  background: linear-gradient(to bottom, #a0e7e5, #b4f8c8);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 12px 0;
+  font-size: 2.2rem;
+  color: #ff4081;
+}
+
+#question { font-size: 1.2rem; color: #333; margin-bottom: 8px; }
+
+.controls {
+  margin: 10px 0 14px 0;
+}
+
+#game-area {
+  width: 100%;
+  height: 520px;
+  margin: 0 auto;
+  border-radius: 14px;
+  background: linear-gradient(to top, #fff1e6, #ffeedd);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  position: relative;
+  overflow: hidden;
+}
+
+/* balloon basics */
+.balloon {
+  position: absolute;
+  bottom: -140px;
+  width: 70px;
+  height: 90px;
+  border-radius: 50%;
+  color: #fff;
+  font-weight: 700;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  cursor: pointer;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+  animation: floatUp linear forwards;
+}
+
+/* different colors for variety */
+.balloon:nth-child(1){ background: #ff6b6b; }
+.balloon:nth-child(2){ background: #feca57; }
+.balloon:nth-child(3){ background: #1dd1a1; }
+.balloon:nth-child(4){ background: #5f27cd; }
+.balloon:nth-child(5){ background: #48dbfb; }
+.balloon:nth-child(6){ background: #ff9ff3; }
+.balloon:nth-child(7){ background: #ff8c00; }
+.balloon:nth-child(8){ background: #10ac84; }
+
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-760px); opacity: 0; }
+}
+
+/* blast (pop) animation */
+.blast {
+  animation: pop 0.4s ease-out forwards;
+  background: radial-gradient(circle, #ffeb3b, #f44336);
+}
+@keyframes pop {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.8); opacity: 0.8; }
+  100% { transform: scale(0); opacity: 0; }
+}
+
+/* wrong (shake) */
+.wrong {
+  animation: shake 0.35s;
+}
+@keyframes shake {
+  0%,100% { transform: translateX(0); }
+  25% { transform: translateX(-8px); }
+  50% { transform: translateX(8px); }
+  75% { transform: translateX(-8px); }
+}
+
+#result { margin-top: 12px; font-size: 1.2rem; font-weight: 700; }
+#score { margin-left: 12px; font-weight: 700; }
+button { padding: 8px 14px; border-radius: 8px; border: none; background:#ff4081; color:#fff; cursor:pointer; }
+select { margin-left:6px; padding:6px 8px; border-radius:6px; }

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>🎈 LCM Balloon Pop</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎈 LCM Balloon Pop 🎈</h1>
+
+    <p id="question" style="display:block">
+      Find the LCM of <span id="num1">?</span> and <span id="num2">?</span>
+    </p>
+
+    <div class="controls">
+      <button id="start-btn">Start Game</button>
+      <label>Speed:
+        <select id="speed">
+          <option value="normal">Normal</option>
+          <option value="slow">Slow</option>
+          <option value="fast">Fast</option>
+        </select>
+      </label>
+      <span id="score">Score: 0</span>
+    </div>
+
+    <div id="game-area"></div>
+    <p id="result"></p>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
